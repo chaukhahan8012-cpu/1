@@ -16,12 +16,12 @@ st.markdown("""
     """, unsafe_allow_html=True)
 
 # SIDEBAR ĐIỀU HƯỚNG
-st.sidebar.title("💎 AgriLoop Pro")
+st.sidebar.title("AgriLoop Pro")
 menu = st.sidebar.selectbox("PHÂN QUYỀN HỆ THỐNG:", ["Tổng quan Chiến lược", "Truy xuất Nguồn gốc", "Tối ưu Vận hành"])
 
 # --- TAB 1: TỔNG QUAN CHIẾN LƯỢC (BIỂU ĐỒ SỐ LIỆU) ---
 if menu == "Tổng quan Chiến lược":
-    st.title("📊 Báo cáo Hiệu suất Chuỗi cung ứng (Quarterly)")
+    st.title("Báo cáo Hiệu suất Chuỗi cung ứng (Quarterly)")
     
     # Chỉ số tổng hợp
     m1, m2, m3, m4 = st.columns(4)
@@ -43,7 +43,7 @@ if menu == "Tổng quan Chiến lược":
 
 # --- TAB 2: TRUY XUẤT NGUỒN GỐC (THÔNG SỐ SENSOR) ---
 elif menu == "Truy xuất Nguồn gốc":
-    st.title("🆔 Hệ thống Truy xuất Nguồn gốc Kỹ thuật số")
+    st.title("Hệ thống Truy xuất Nguồn gốc Kỹ thuật số")
     
     c1, c2 = st.columns([1, 2])
     with c1:
@@ -52,7 +52,7 @@ elif menu == "Truy xuất Nguồn gốc":
         batch_id = st.text_input("Dán mã ID hoặc Quét mã:", "BATCH-AL-HUB-2026")
         
     with c2:
-        st.subheader("🌡️ Thông số Kiểm định Môi trường (Real-time)")
+        st.subheader("Thông số Kiểm định Môi trường (Real-time)")
         s1, s2, s3 = st.columns(3)
         s1.metric("Độ ẩm (Humidity)", "12.5%", "Đạt chuẩn")
         s2.metric("Nhiệt độ (Temp)", "28.4°C", "Ổn định")
@@ -69,6 +69,6 @@ elif menu == "Truy xuất Nguồn gốc":
 
 # --- TAB 3: TỐI ƯU VẬN HÀNH ---
 elif menu == "Tối ưu Vận hành":
-    st.title("🚚 Điều hành Logistics thông minh")
+    st.title("Điều hành Logistics thông minh")
     st.info("Hệ thống tự động ghép chuyến (Pooling) để tối ưu chi phí.")
     # (Có thể dán lại code bản đồ ArcLayer cũ vào đây)
